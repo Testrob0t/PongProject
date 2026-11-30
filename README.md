@@ -11,6 +11,7 @@ The original assignment required a single-player mode. I also decided to impleme
 - Scoring system.
 - Game over screen.
 - The match ends when a player reaches 10 points.
+- Three difficulty levels: Easy, Hard and Impossible.
 
 ## Controls
 
@@ -24,3 +25,17 @@ The original assignment required a single-player mode. I also decided to impleme
 - Unity
 - C#
 - Visual Studio Code
+  
+## Screenshots
+
+### Gameplay
+
+![Gameplay](gameplay.png)
+
+### Main Menu
+
+![Main Menu](main-menu.png)
+
+### Difficulty Selection
+
+![Difficulty Selection](difficulty.png)
