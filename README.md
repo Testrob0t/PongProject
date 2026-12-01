@@ -28,10 +28,6 @@ The original assignment required a single-player mode. I also decided to impleme
   
 ## Screenshots
 
-### Gameplay
-
-![Gameplay](gameplay.png)
-
 ### Main Menu
 
 ![Main Menu](main-menu.png)
@@ -39,3 +35,12 @@ The original assignment required a single-player mode. I also decided to impleme
 ### Difficulty Selection
 
 ![Difficulty Selection](difficulty.png)
+
+### Gameplay
+
+![Gameplay](gameplay.png)
+
+
+### End-Game Screen
+
+![End-Game Screen](game-over.png)
