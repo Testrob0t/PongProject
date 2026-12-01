@@ -9,9 +9,9 @@ The original assignment required a single-player mode. I also decided to impleme
 - Single-player mode against the computer.
 - Local multiplayer for two players.
 - Scoring system.
-- Game over screen.
 - The match ends when a player reaches 10 points.
 - Three difficulty levels: Easy, Hard and Impossible.
+- Dynamic end-game screen that displays the winner.
 
 ## Controls
 
