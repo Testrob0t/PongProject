@@ -16,9 +16,11 @@ The original assignment required a single-player mode. I also decided to impleme
 ## Controls
 
 | Mode | Player 1 | Player 2 |
-|---|---|---|
-| Single-player | WASD | Computer |
-| Local multiplayer | WASD | Arrow keys |
+| --- | --- | --- |
+| Single-player | WASD or Arrow Keys | Computer |
+| Local multiplayer | WASD | Arrow Keys |
+
+Press **Space** to launch the ball.
 
 ## Technologies
 
